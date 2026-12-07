@@ -1,0 +1,549 @@
+{
+  "count": 135,
+  "totalBytes": 1054933,
+  "maxBytes": 19934,
+  "staticFallback": true,
+  "method": "Actual Three.js ObjectLoader meshes, CPU camera projection and shaded triangle rasterization in Pillow; no WebGL or generative imagery.",
+  "files": [
+    {
+      "file": "book3-aequivar.png",
+      "bytes": 12453
+    },
+    {
+      "file": "book3-concordance-gate.png",
+      "bytes": 6804
+    },
+    {
+      "file": "book3-contrition-golem.png",
+      "bytes": 9173
+    },
+    {
+      "file": "book3-ethon-witness.png",
+      "bytes": 14081
+    },
+    {
+      "file": "book3-ledger-warden.png",
+      "bytes": 6229
+    },
+    {
+      "file": "book3-lexa-pactwright.png",
+      "bytes": 15319
+    },
+    {
+      "file": "book3-lexipact-crucible.png",
+      "bytes": 7828
+    },
+    {
+      "file": "book3-mirror-cantor.png",
+      "bytes": 11786
+    },
+    {
+      "file": "book3-oathbound-husk.png",
+      "bytes": 9778
+    },
+    {
+      "file": "book3-witness-cairn.png",
+      "bytes": 5439
+    },
+    {
+      "file": "book3-witness-moth.png",
+      "bytes": 10132
+    },
+    {
+      "file": "champion-akira.png",
+      "bytes": 7833
+    },
+    {
+      "file": "champion-alita.png",
+      "bytes": 10819
+    },
+    {
+      "file": "champion-aurealius.png",
+      "bytes": 8081
+    },
+    {
+      "file": "champion-brigid.png",
+      "bytes": 8989
+    },
+    {
+      "file": "champion-cassian.png",
+      "bytes": 8910
+    },
+    {
+      "file": "champion-convex.png",
+      "bytes": 8388
+    },
+    {
+      "file": "champion-dante.png",
+      "bytes": 10774
+    },
+    {
+      "file": "champion-elara.png",
+      "bytes": 10958
+    },
+    {
+      "file": "champion-fenn.png",
+      "bytes": 8636
+    },
+    {
+      "file": "champion-isolde.png",
+      "bytes": 10737
+    },
+    {
+      "file": "champion-leander.png",
+      "bytes": 7064
+    },
+    {
+      "file": "champion-lucia.png",
+      "bytes": 10197
+    },
+    {
+      "file": "champion-luxio.png",
+      "bytes": 8454
+    },
+    {
+      "file": "champion-maeve.png",
+      "bytes": 9953
+    },
+    {
+      "file": "champion-moros.png",
+      "bytes": 9586
+    },
+    {
+      "file": "champion-nyx.png",
+      "bytes": 9512
+    },
+    {
+      "file": "champion-prime-featured.png",
+      "bytes": 19934
+    },
+    {
+      "file": "champion-prime.png",
+      "bytes": 10811
+    },
+    {
+      "file": "champion-rhoka.png",
+      "bytes": 9492
+    },
+    {
+      "file": "champion-rook.png",
+      "bytes": 8928
+    },
+    {
+      "file": "champion-seraphine.png",
+      "bytes": 11589
+    },
+    {
+      "file": "champion-starr.png",
+      "bytes": 8852
+    },
+    {
+      "file": "champion-talos.png",
+      "bytes": 9160
+    },
+    {
+      "file": "champion-vesper.png",
+      "bytes": 9292
+    },
+    {
+      "file": "champion-willow.png",
+      "bytes": 9495
+    },
+    {
+      "file": "enemy-archer.png",
+      "bytes": 5360
+    },
+    {
+      "file": "enemy-ashseraph.png",
+      "bytes": 9591
+    },
+    {
+      "file": "enemy-baelith.png",
+      "bytes": 9308
+    },
+    {
+      "file": "enemy-bomber.png",
+      "bytes": 5553
+    },
+    {
+      "file": "enemy-brimbrute.png",
+      "bytes": 6940
+    },
+    {
+      "file": "enemy-brute.png",
+      "bytes": 7631
+    },
+    {
+      "file": "enemy-bulwark.png",
+      "bytes": 6831
+    },
+    {
+      "file": "enemy-cherub.png",
+      "bytes": 8988
+    },
+    {
+      "file": "enemy-choir.png",
+      "bytes": 9604
+    },
+    {
+      "file": "enemy-chorister.png",
+      "bytes": 10371
+    },
+    {
+      "file": "enemy-cinderdrake.png",
+      "bytes": 7092
+    },
+    {
+      "file": "enemy-cinderwitch.png",
+      "bytes": 6657
+    },
+    {
+      "file": "enemy-colossus.png",
+      "bytes": 7040
+    },
+    {
+      "file": "enemy-corinth.png",
+      "bytes": 10170
+    },
+    {
+      "file": "enemy-duskvespid.png",
+      "bytes": 8776
+    },
+    {
+      "file": "enemy-gargoyle.png",
+      "bytes": 8313
+    },
+    {
+      "file": "enemy-golem.png",
+      "bytes": 6203
+    },
+    {
+      "file": "enemy-gorebull.png",
+      "bytes": 5806
+    },
+    {
+      "file": "enemy-gorgrim.png",
+      "bytes": 7899
+    },
+    {
+      "file": "enemy-gravecaller.png",
+      "bytes": 7793
+    },
+    {
+      "file": "enemy-halowarden.png",
+      "bytes": 9457
+    },
+    {
+      "file": "enemy-hatchling.png",
+      "bytes": 8204
+    },
+    {
+      "file": "enemy-hellhound.png",
+      "bytes": 5649
+    },
+    {
+      "file": "enemy-hexer.png",
+      "bytes": 6575
+    },
+    {
+      "file": "enemy-imp.png",
+      "bytes": 7572
+    },
+    {
+      "file": "enemy-leaper.png",
+      "bytes": 5754
+    },
+    {
+      "file": "enemy-malgrath.png",
+      "bytes": 8301
+    },
+    {
+      "file": "enemy-maw.png",
+      "bytes": 10412
+    },
+    {
+      "file": "enemy-mender.png",
+      "bytes": 6764
+    },
+    {
+      "file": "enemy-mutant.png",
+      "bytes": 5578
+    },
+    {
+      "file": "enemy-nightshade.png",
+      "bytes": 6895
+    },
+    {
+      "file": "enemy-ophanel.png",
+      "bytes": 11551
+    },
+    {
+      "file": "enemy-paragon.png",
+      "bytes": 10132
+    },
+    {
+      "file": "enemy-parasite.png",
+      "bytes": 7706
+    },
+    {
+      "file": "enemy-pumpkin.png",
+      "bytes": 9054
+    },
+    {
+      "file": "enemy-queen.png",
+      "bytes": 6986
+    },
+    {
+      "file": "enemy-ramshell.png",
+      "bytes": 5144
+    },
+    {
+      "file": "enemy-razor.png",
+      "bytes": 8448
+    },
+    {
+      "file": "enemy-riftmanta.png",
+      "bytes": 6421
+    },
+    {
+      "file": "enemy-riftwraith.png",
+      "bytes": 7154
+    },
+    {
+      "file": "enemy-seraphim.png",
+      "bytes": 10862
+    },
+    {
+      "file": "enemy-seraphling.png",
+      "bytes": 8526
+    },
+    {
+      "file": "enemy-seraxis.png",
+      "bytes": 9719
+    },
+    {
+      "file": "enemy-shockhopper.png",
+      "bytes": 6827
+    },
+    {
+      "file": "enemy-sniper.png",
+      "bytes": 5256
+    },
+    {
+      "file": "enemy-sovereign.png",
+      "bytes": 6781
+    },
+    {
+      "file": "enemy-spitter.png",
+      "bytes": 6061
+    },
+    {
+      "file": "enemy-stalker.png",
+      "bytes": 4852
+    },
+    {
+      "file": "enemy-stormskimmer.png",
+      "bytes": 9955
+    },
+    {
+      "file": "enemy-twinecho.png",
+      "bytes": 9105
+    },
+    {
+      "file": "enemy-vexis.png",
+      "bytes": 5029
+    },
+    {
+      "file": "enemy-warrok.png",
+      "bytes": 8818
+    },
+    {
+      "file": "model-altar.png",
+      "bytes": 4519
+    },
+    {
+      "file": "model-atlas.png",
+      "bytes": 16327
+    },
+    {
+      "file": "model-banner.png",
+      "bytes": 2354
+    },
+    {
+      "file": "model-barrels.png",
+      "bytes": 6291
+    },
+    {
+      "file": "model-bench.png",
+      "bytes": 3445
+    },
+    {
+      "file": "model-bigpine.png",
+      "bytes": 3748
+    },
+    {
+      "file": "model-bookshelf.png",
+      "bytes": 8437
+    },
+    {
+      "file": "model-boulder.png",
+      "bytes": 5235
+    },
+    {
+      "file": "model-brazier.png",
+      "bytes": 4649
+    },
+    {
+      "file": "model-bridge.png",
+      "bytes": 5818
+    },
+    {
+      "file": "model-campfire.png",
+      "bytes": 6628
+    },
+    {
+      "file": "model-cart.png",
+      "bytes": 3889
+    },
+    {
+      "file": "model-chest.png",
+      "bytes": 5499
+    },
+    {
+      "file": "model-crates.png",
+      "bytes": 4733
+    },
+    {
+      "file": "model-crystals.png",
+      "bytes": 5913
+    },
+    {
+      "file": "model-darch.png",
+      "bytes": 5338
+    },
+    {
+      "file": "model-ddoor.png",
+      "bytes": 5277
+    },
+    {
+      "file": "model-doorway.png",
+      "bytes": 5775
+    },
+    {
+      "file": "model-dwall.png",
+      "bytes": 5641
+    },
+    {
+      "file": "model-flowers.png",
+      "bytes": 4767
+    },
+    {
+      "file": "model-forge.png",
+      "bytes": 8371
+    },
+    {
+      "file": "model-guildhall.png",
+      "bytes": 10816
+    },
+    {
+      "file": "model-kstatue.png",
+      "bytes": 5501
+    },
+    {
+      "file": "model-lamp.png",
+      "bytes": 2398
+    },
+    {
+      "file": "model-mon.png",
+      "bytes": 6892
+    },
+    {
+      "file": "model-mush.png",
+      "bytes": 4103
+    },
+    {
+      "file": "model-ncm_terminal.png",
+      "bytes": 4885
+    },
+    {
+      "file": "model-oak.png",
+      "bytes": 4918
+    },
+    {
+      "file": "model-pillar.png",
+      "bytes": 3500
+    },
+    {
+      "file": "model-portal.png",
+      "bytes": 8899
+    },
+    {
+      "file": "model-portalS.png",
+      "bytes": 8899
+    },
+    {
+      "file": "model-relic.png",
+      "bytes": 7868
+    },
+    {
+      "file": "model-rpedestal.png",
+      "bytes": 5312
+    },
+    {
+      "file": "model-sarco.png",
+      "bytes": 3925
+    },
+    {
+      "file": "model-shop.png",
+      "bytes": 9741
+    },
+    {
+      "file": "model-sigil.png",
+      "bytes": 9212
+    },
+    {
+      "file": "model-skullpole.png",
+      "bytes": 3170
+    },
+    {
+      "file": "model-spire.png",
+      "bytes": 7667
+    },
+    {
+      "file": "model-stall.png",
+      "bytes": 6007
+    },
+    {
+      "file": "model-tavern.png",
+      "bytes": 9841
+    },
+    {
+      "file": "model-tent.png",
+      "bytes": 3003
+    },
+    {
+      "file": "model-throne.png",
+      "bytes": 4117
+    },
+    {
+      "file": "model-tree.png",
+      "bytes": 3750
+    },
+    {
+      "file": "model-well.png",
+      "bytes": 4294
+    },
+    {
+      "file": "scene-ch1.png",
+      "bytes": 13848
+    },
+    {
+      "file": "scene-ch8.png",
+      "bytes": 13427
+    },
+    {
+      "file": "scene-hub.png",
+      "bytes": 9346
+    }
+  ]
+}

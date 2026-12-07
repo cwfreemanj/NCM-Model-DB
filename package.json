@@ -1,0 +1,21 @@
+{
+  "name": "gfp-vox-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Neon Codex live asset library and Vox voxel studio for Wix and Railway",
+  "scripts": {
+    "start": "node server/index.mjs",
+    "dev": "node server/index.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "assets": "node scripts/extract-assets.cjs",
+    "build:standalone": "node scripts/build-standalone.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.128.0"
+  }
+}

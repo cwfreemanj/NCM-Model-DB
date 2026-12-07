@@ -1,0 +1,954 @@
+{
+  "sourceGame": "Neon Codex Massive v1.1.7",
+  "sourceBookRevision": 5,
+  "counts": {
+    "characters": 26,
+    "enemies": 58,
+    "buildings": 24,
+    "dungeons": 3,
+    "props": 23
+  },
+  "rawBytes": 8350451,
+  "gzipBytes": 1408459,
+  "report": [
+    {
+      "id": "champion-starr",
+      "parts": 55,
+      "clips": 13,
+      "bytes": 117519,
+      "gzip": 20715
+    },
+    {
+      "id": "champion-aurealius",
+      "parts": 51,
+      "clips": 13,
+      "bytes": 113511,
+      "gzip": 20102
+    },
+    {
+      "id": "champion-willow",
+      "parts": 70,
+      "clips": 9,
+      "bytes": 82764,
+      "gzip": 16018
+    },
+    {
+      "id": "champion-akira",
+      "parts": 51,
+      "clips": 16,
+      "bytes": 94671,
+      "gzip": 18182
+    },
+    {
+      "id": "champion-talos",
+      "parts": 59,
+      "clips": 12,
+      "bytes": 98286,
+      "gzip": 19088
+    },
+    {
+      "id": "champion-dante",
+      "parts": 59,
+      "clips": 13,
+      "bytes": 110140,
+      "gzip": 19567
+    },
+    {
+      "id": "champion-seraphine",
+      "parts": 67,
+      "clips": 11,
+      "bytes": 116527,
+      "gzip": 18622
+    },
+    {
+      "id": "champion-vesper",
+      "parts": 65,
+      "clips": 13,
+      "bytes": 92359,
+      "gzip": 16084
+    },
+    {
+      "id": "champion-brigid",
+      "parts": 61,
+      "clips": 11,
+      "bytes": 89237,
+      "gzip": 16852
+    },
+    {
+      "id": "champion-fenn",
+      "parts": 60,
+      "clips": 10,
+      "bytes": 89652,
+      "gzip": 17258
+    },
+    {
+      "id": "champion-leander",
+      "parts": 52,
+      "clips": 12,
+      "bytes": 111633,
+      "gzip": 17856
+    },
+    {
+      "id": "champion-nyx",
+      "parts": 59,
+      "clips": 10,
+      "bytes": 93122,
+      "gzip": 15038
+    },
+    {
+      "id": "champion-moros",
+      "parts": 78,
+      "clips": 12,
+      "bytes": 143212,
+      "gzip": 20438
+    },
+    {
+      "id": "champion-alita",
+      "parts": 76,
+      "clips": 12,
+      "bytes": 94245,
+      "gzip": 16207
+    },
+    {
+      "id": "champion-rhoka",
+      "parts": 47,
+      "clips": 11,
+      "bytes": 82308,
+      "gzip": 15717
+    },
+    {
+      "id": "champion-isolde",
+      "parts": 56,
+      "clips": 11,
+      "bytes": 94481,
+      "gzip": 15635
+    },
+    {
+      "id": "champion-cassian",
+      "parts": 53,
+      "clips": 11,
+      "bytes": 83415,
+      "gzip": 16105
+    },
+    {
+      "id": "champion-maeve",
+      "parts": 76,
+      "clips": 11,
+      "bytes": 101085,
+      "gzip": 17735
+    },
+    {
+      "id": "champion-rook",
+      "parts": 62,
+      "clips": 11,
+      "bytes": 90366,
+      "gzip": 15376
+    },
+    {
+      "id": "champion-elara",
+      "parts": 66,
+      "clips": 11,
+      "bytes": 94962,
+      "gzip": 16039
+    },
+    {
+      "id": "champion-lucia",
+      "parts": 122,
+      "clips": 11,
+      "bytes": 134123,
+      "gzip": 24122
+    },
+    {
+      "id": "champion-luxio",
+      "parts": 115,
+      "clips": 11,
+      "bytes": 123884,
+      "gzip": 23938
+    },
+    {
+      "id": "champion-convex",
+      "parts": 71,
+      "clips": 11,
+      "bytes": 96398,
+      "gzip": 17423
+    },
+    {
+      "id": "champion-prime",
+      "parts": 135,
+      "clips": 11,
+      "bytes": 170835,
+      "gzip": 28627
+    },
+    {
+      "id": "enemy-mutant",
+      "parts": 29,
+      "clips": 1,
+      "bytes": 19018,
+      "gzip": 3758
+    },
+    {
+      "id": "enemy-brute",
+      "parts": 36,
+      "clips": 1,
+      "bytes": 22494,
+      "gzip": 4273
+    },
+    {
+      "id": "enemy-parasite",
+      "parts": 31,
+      "clips": 1,
+      "bytes": 19402,
+      "gzip": 3799
+    },
+    {
+      "id": "enemy-nightshade",
+      "parts": 24,
+      "clips": 2,
+      "bytes": 34466,
+      "gzip": 6592
+    },
+    {
+      "id": "enemy-pumpkin",
+      "parts": 37,
+      "clips": 1,
+      "bytes": 22599,
+      "gzip": 4259
+    },
+    {
+      "id": "enemy-warrok",
+      "parts": 40,
+      "clips": 2,
+      "bytes": 54707,
+      "gzip": 10105
+    },
+    {
+      "id": "enemy-maw",
+      "parts": 49,
+      "clips": 2,
+      "bytes": 56929,
+      "gzip": 10139
+    },
+    {
+      "id": "enemy-razor",
+      "parts": 29,
+      "clips": 1,
+      "bytes": 20471,
+      "gzip": 3975
+    },
+    {
+      "id": "enemy-stalker",
+      "parts": 21,
+      "clips": 2,
+      "bytes": 18368,
+      "gzip": 3991
+    },
+    {
+      "id": "enemy-bulwark",
+      "parts": 27,
+      "clips": 1,
+      "bytes": 20883,
+      "gzip": 4238
+    },
+    {
+      "id": "enemy-golem",
+      "parts": 24,
+      "clips": 1,
+      "bytes": 18425,
+      "gzip": 3727
+    },
+    {
+      "id": "enemy-leaper",
+      "parts": 24,
+      "clips": 1,
+      "bytes": 17613,
+      "gzip": 3593
+    },
+    {
+      "id": "enemy-shockhopper",
+      "parts": 24,
+      "clips": 1,
+      "bytes": 18142,
+      "gzip": 3709
+    },
+    {
+      "id": "enemy-gorebull",
+      "parts": 25,
+      "clips": 2,
+      "bytes": 20171,
+      "gzip": 4351
+    },
+    {
+      "id": "enemy-ramshell",
+      "parts": 23,
+      "clips": 1,
+      "bytes": 16083,
+      "gzip": 3425
+    },
+    {
+      "id": "enemy-archer",
+      "parts": 22,
+      "clips": 1,
+      "bytes": 18299,
+      "gzip": 3810
+    },
+    {
+      "id": "enemy-sniper",
+      "parts": 22,
+      "clips": 1,
+      "bytes": 18424,
+      "gzip": 3815
+    },
+    {
+      "id": "enemy-hexer",
+      "parts": 18,
+      "clips": 2,
+      "bytes": 33807,
+      "gzip": 6572
+    },
+    {
+      "id": "enemy-spitter",
+      "parts": 18,
+      "clips": 1,
+      "bytes": 15715,
+      "gzip": 3346
+    },
+    {
+      "id": "enemy-mender",
+      "parts": 18,
+      "clips": 2,
+      "bytes": 33807,
+      "gzip": 6566
+    },
+    {
+      "id": "enemy-gravecaller",
+      "parts": 24,
+      "clips": 1,
+      "bytes": 17652,
+      "gzip": 3786
+    },
+    {
+      "id": "enemy-bomber",
+      "parts": 20,
+      "clips": 1,
+      "bytes": 16476,
+      "gzip": 3433
+    },
+    {
+      "id": "enemy-gorgrim",
+      "parts": 28,
+      "clips": 1,
+      "bytes": 21439,
+      "gzip": 4381
+    },
+    {
+      "id": "enemy-queen",
+      "parts": 25,
+      "clips": 2,
+      "bytes": 36697,
+      "gzip": 7171
+    },
+    {
+      "id": "enemy-vexis",
+      "parts": 22,
+      "clips": 1,
+      "bytes": 19017,
+      "gzip": 3969
+    },
+    {
+      "id": "enemy-colossus",
+      "parts": 28,
+      "clips": 1,
+      "bytes": 20011,
+      "gzip": 4012
+    },
+    {
+      "id": "enemy-sovereign",
+      "parts": 31,
+      "clips": 2,
+      "bytes": 40133,
+      "gzip": 7837
+    },
+    {
+      "id": "enemy-seraphling",
+      "parts": 77,
+      "clips": 2,
+      "bytes": 50267,
+      "gzip": 8792
+    },
+    {
+      "id": "enemy-halowarden",
+      "parts": 82,
+      "clips": 2,
+      "bytes": 53067,
+      "gzip": 9357
+    },
+    {
+      "id": "enemy-choir",
+      "parts": 73,
+      "clips": 2,
+      "bytes": 65851,
+      "gzip": 12259
+    },
+    {
+      "id": "enemy-imp",
+      "parts": 40,
+      "clips": 2,
+      "bytes": 34478,
+      "gzip": 6494
+    },
+    {
+      "id": "enemy-hellhound",
+      "parts": 25,
+      "clips": 2,
+      "bytes": 20034,
+      "gzip": 4278
+    },
+    {
+      "id": "enemy-brimbrute",
+      "parts": 26,
+      "clips": 1,
+      "bytes": 19304,
+      "gzip": 3861
+    },
+    {
+      "id": "enemy-cinderwitch",
+      "parts": 17,
+      "clips": 1,
+      "bytes": 15448,
+      "gzip": 3410
+    },
+    {
+      "id": "enemy-hatchling",
+      "parts": 58,
+      "clips": 2,
+      "bytes": 43918,
+      "gzip": 8465
+    },
+    {
+      "id": "enemy-paragon",
+      "parts": 58,
+      "clips": 2,
+      "bytes": 45672,
+      "gzip": 8818
+    },
+    {
+      "id": "enemy-chorister",
+      "parts": 50,
+      "clips": 2,
+      "bytes": 41267,
+      "gzip": 8078
+    },
+    {
+      "id": "enemy-riftwraith",
+      "parts": 29,
+      "clips": 2,
+      "bytes": 47719,
+      "gzip": 9402
+    },
+    {
+      "id": "enemy-gargoyle",
+      "parts": 39,
+      "clips": 2,
+      "bytes": 51062,
+      "gzip": 9905
+    },
+    {
+      "id": "enemy-cherub",
+      "parts": 75,
+      "clips": 2,
+      "bytes": 66563,
+      "gzip": 12471
+    },
+    {
+      "id": "enemy-cinderdrake",
+      "parts": 42,
+      "clips": 2,
+      "bytes": 52166,
+      "gzip": 10063
+    },
+    {
+      "id": "enemy-seraphim",
+      "parts": 89,
+      "clips": 2,
+      "bytes": 83196,
+      "gzip": 14055
+    },
+    {
+      "id": "enemy-ophanel",
+      "parts": 98,
+      "clips": 2,
+      "bytes": 85650,
+      "gzip": 15461
+    },
+    {
+      "id": "enemy-malgrath",
+      "parts": 47,
+      "clips": 2,
+      "bytes": 38452,
+      "gzip": 7152
+    },
+    {
+      "id": "enemy-twinecho",
+      "parts": 56,
+      "clips": 2,
+      "bytes": 45275,
+      "gzip": 8795
+    },
+    {
+      "id": "enemy-ashseraph",
+      "parts": 80,
+      "clips": 2,
+      "bytes": 68767,
+      "gzip": 12937
+    },
+    {
+      "id": "enemy-baelith",
+      "parts": 46,
+      "clips": 2,
+      "bytes": 40120,
+      "gzip": 7555
+    },
+    {
+      "id": "enemy-seraxis",
+      "parts": 59,
+      "clips": 2,
+      "bytes": 46669,
+      "gzip": 9104
+    },
+    {
+      "id": "enemy-corinth",
+      "parts": 66,
+      "clips": 2,
+      "bytes": 66993,
+      "gzip": 13366
+    },
+    {
+      "id": "enemy-riftmanta",
+      "parts": 54,
+      "clips": 2,
+      "bytes": 40212,
+      "gzip": 7690
+    },
+    {
+      "id": "enemy-stormskimmer",
+      "parts": 42,
+      "clips": 2,
+      "bytes": 41821,
+      "gzip": 8072
+    },
+    {
+      "id": "enemy-duskvespid",
+      "parts": 75,
+      "clips": 2,
+      "bytes": 58687,
+      "gzip": 11736
+    },
+    {
+      "id": "model-forge",
+      "parts": 72,
+      "clips": 0,
+      "bytes": 36015,
+      "gzip": 6420
+    },
+    {
+      "id": "model-tavern",
+      "parts": 126,
+      "clips": 0,
+      "bytes": 51734,
+      "gzip": 8524
+    },
+    {
+      "id": "model-shop",
+      "parts": 40,
+      "clips": 1,
+      "bytes": 37682,
+      "gzip": 6692
+    },
+    {
+      "id": "model-guildhall",
+      "parts": 167,
+      "clips": 1,
+      "bytes": 72504,
+      "gzip": 11965
+    },
+    {
+      "id": "model-spire",
+      "parts": 40,
+      "clips": 1,
+      "bytes": 31978,
+      "gzip": 7464
+    },
+    {
+      "id": "model-mon",
+      "parts": 13,
+      "clips": 1,
+      "bytes": 22156,
+      "gzip": 5732
+    },
+    {
+      "id": "model-portal",
+      "parts": 34,
+      "clips": 1,
+      "bytes": 60528,
+      "gzip": 11173
+    },
+    {
+      "id": "model-doorway",
+      "parts": 16,
+      "clips": 0,
+      "bytes": 11932,
+      "gzip": 2681
+    },
+    {
+      "id": "model-portalS",
+      "parts": 34,
+      "clips": 1,
+      "bytes": 60498,
+      "gzip": 11143
+    },
+    {
+      "id": "model-well",
+      "parts": 7,
+      "clips": 0,
+      "bytes": 6867,
+      "gzip": 1915
+    },
+    {
+      "id": "model-bridge",
+      "parts": 17,
+      "clips": 0,
+      "bytes": 8169,
+      "gzip": 1941
+    },
+    {
+      "id": "model-tent",
+      "parts": 4,
+      "clips": 0,
+      "bytes": 4594,
+      "gzip": 1478
+    },
+    {
+      "id": "model-stall",
+      "parts": 22,
+      "clips": 0,
+      "bytes": 11864,
+      "gzip": 2563
+    },
+    {
+      "id": "model-dwall",
+      "parts": 20,
+      "clips": 0,
+      "bytes": 10409,
+      "gzip": 2255
+    },
+    {
+      "id": "model-darch",
+      "parts": 8,
+      "clips": 0,
+      "bytes": 5883,
+      "gzip": 1681
+    },
+    {
+      "id": "model-ddoor",
+      "parts": 12,
+      "clips": 0,
+      "bytes": 8669,
+      "gzip": 2159
+    },
+    {
+      "id": "model-pillar",
+      "parts": 5,
+      "clips": 0,
+      "bytes": 4616,
+      "gzip": 1473
+    },
+    {
+      "id": "model-altar",
+      "parts": 7,
+      "clips": 1,
+      "bytes": 9065,
+      "gzip": 2767
+    },
+    {
+      "id": "model-throne",
+      "parts": 11,
+      "clips": 0,
+      "bytes": 7354,
+      "gzip": 1914
+    },
+    {
+      "id": "model-bookshelf",
+      "parts": 37,
+      "clips": 0,
+      "bytes": 17971,
+      "gzip": 3322
+    },
+    {
+      "id": "model-atlas",
+      "parts": 79,
+      "clips": 1,
+      "bytes": 45572,
+      "gzip": 8996
+    },
+    {
+      "id": "model-tree",
+      "parts": 4,
+      "clips": 0,
+      "bytes": 3723,
+      "gzip": 1337
+    },
+    {
+      "id": "model-oak",
+      "parts": 5,
+      "clips": 0,
+      "bytes": 3833,
+      "gzip": 1420
+    },
+    {
+      "id": "model-bigpine",
+      "parts": 4,
+      "clips": 0,
+      "bytes": 3702,
+      "gzip": 1325
+    },
+    {
+      "id": "model-boulder",
+      "parts": 2,
+      "clips": 0,
+      "bytes": 2626,
+      "gzip": 1145
+    },
+    {
+      "id": "model-crystals",
+      "parts": 6,
+      "clips": 0,
+      "bytes": 4930,
+      "gzip": 1721
+    },
+    {
+      "id": "model-mush",
+      "parts": 8,
+      "clips": 0,
+      "bytes": 5683,
+      "gzip": 1685
+    },
+    {
+      "id": "model-flowers",
+      "parts": 32,
+      "clips": 0,
+      "bytes": 12029,
+      "gzip": 2446
+    },
+    {
+      "id": "model-banner",
+      "parts": 4,
+      "clips": 1,
+      "bytes": 6259,
+      "gzip": 2161
+    },
+    {
+      "id": "model-lamp",
+      "parts": 5,
+      "clips": 0,
+      "bytes": 4654,
+      "gzip": 1519
+    },
+    {
+      "id": "model-campfire",
+      "parts": 13,
+      "clips": 1,
+      "bytes": 10260,
+      "gzip": 3179
+    },
+    {
+      "id": "model-cart",
+      "parts": 14,
+      "clips": 0,
+      "bytes": 7804,
+      "gzip": 2004
+    },
+    {
+      "id": "model-bench",
+      "parts": 4,
+      "clips": 0,
+      "bytes": 3389,
+      "gzip": 1222
+    },
+    {
+      "id": "model-crates",
+      "parts": 9,
+      "clips": 0,
+      "bytes": 5569,
+      "gzip": 1632
+    },
+    {
+      "id": "model-barrels",
+      "parts": 9,
+      "clips": 0,
+      "bytes": 5250,
+      "gzip": 1518
+    },
+    {
+      "id": "model-chest",
+      "parts": 6,
+      "clips": 0,
+      "bytes": 4392,
+      "gzip": 1494
+    },
+    {
+      "id": "model-brazier",
+      "parts": 4,
+      "clips": 1,
+      "bytes": 6794,
+      "gzip": 2238
+    },
+    {
+      "id": "model-kstatue",
+      "parts": 15,
+      "clips": 0,
+      "bytes": 10147,
+      "gzip": 2381
+    },
+    {
+      "id": "model-sigil",
+      "parts": 4,
+      "clips": 1,
+      "bytes": 10690,
+      "gzip": 3014
+    },
+    {
+      "id": "model-relic",
+      "parts": 3,
+      "clips": 1,
+      "bytes": 26234,
+      "gzip": 5990
+    },
+    {
+      "id": "model-rpedestal",
+      "parts": 5,
+      "clips": 0,
+      "bytes": 5137,
+      "gzip": 1546
+    },
+    {
+      "id": "model-skullpole",
+      "parts": 7,
+      "clips": 0,
+      "bytes": 5264,
+      "gzip": 1637
+    },
+    {
+      "id": "model-sarco",
+      "parts": 5,
+      "clips": 0,
+      "bytes": 4876,
+      "gzip": 1447
+    },
+    {
+      "id": "model-ncm_terminal",
+      "parts": 3,
+      "clips": 1,
+      "bytes": 5389,
+      "gzip": 2056
+    },
+    {
+      "id": "scene-hub",
+      "parts": 238,
+      "clips": 0,
+      "bytes": 518603,
+      "gzip": 72734
+    },
+    {
+      "id": "scene-ch1",
+      "parts": 485,
+      "clips": 0,
+      "bytes": 586536,
+      "gzip": 88619
+    },
+    {
+      "id": "scene-ch8",
+      "parts": 576,
+      "clips": 0,
+      "bytes": 681953,
+      "gzip": 98921
+    },
+    {
+      "id": "book3-oathbound-husk",
+      "parts": 69,
+      "clips": 6,
+      "bytes": 105405,
+      "gzip": 14614
+    },
+    {
+      "id": "book3-mirror-cantor",
+      "parts": 67,
+      "clips": 6,
+      "bytes": 100730,
+      "gzip": 14104
+    },
+    {
+      "id": "book3-ledger-warden",
+      "parts": 69,
+      "clips": 6,
+      "bytes": 111044,
+      "gzip": 14829
+    },
+    {
+      "id": "book3-witness-moth",
+      "parts": 70,
+      "clips": 6,
+      "bytes": 94833,
+      "gzip": 13954
+    },
+    {
+      "id": "book3-contrition-golem",
+      "parts": 53,
+      "clips": 6,
+      "bytes": 73991,
+      "gzip": 11035
+    },
+    {
+      "id": "book3-aequivar",
+      "parts": 115,
+      "clips": 6,
+      "bytes": 161707,
+      "gzip": 22628
+    },
+    {
+      "id": "book3-lexa-pactwright",
+      "parts": 237,
+      "clips": 16,
+      "bytes": 428720,
+      "gzip": 48869
+    },
+    {
+      "id": "book3-ethon-witness",
+      "parts": 179,
+      "clips": 16,
+      "bytes": 320146,
+      "gzip": 38943
+    },
+    {
+      "id": "book3-concordance-gate",
+      "parts": 23,
+      "clips": 2,
+      "bytes": 24951,
+      "gzip": 4144
+    },
+    {
+      "id": "book3-lexipact-crucible",
+      "parts": 29,
+      "clips": 2,
+      "bytes": 29668,
+      "gzip": 4737
+    },
+    {
+      "id": "book3-witness-cairn",
+      "parts": 12,
+      "clips": 2,
+      "bytes": 14829,
+      "gzip": 3001
+    }
+  ],
+  "errors": []
+}
