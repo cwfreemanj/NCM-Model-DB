@@ -17,7 +17,7 @@ export function makeServer({store=new Store(process.env.DATA_DIR?join(process.en
  const reply=(res,status,data)=>{res.writeHead(status,{'content-type':'application/json; charset=utf-8','cache-control':'no-store','x-content-type-options':'nosniff'});res.end(JSON.stringify(data))};
  return http.createServer(async(req,res)=>{try{
   const url=new URL(req.url,'http://localhost');res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('Referrer-Policy','strict-origin-when-cross-origin');
-  if(req.method==='GET'&&url.pathname==='/health')return reply(res,200,{ok:true,service:'gfp-vox-atlas',version:'1.0.0'});
+  if(req.method==='GET'&&url.pathname==='/health')return reply(res,200,{ok:true,service:'gfp-vox-atlas',version:'1.1.0'});
   if(req.method==='GET'&&url.pathname==='/api/config')return reply(res,200,{voxEnabled:!!apiKey,communityEnabled:true,requiresWixMember:true});
   if(req.method==='GET'&&url.pathname==='/api/library')return reply(res,200,store.list({category:CATEGORIES.includes(url.searchParams.get('category'))?url.searchParams.get('category'):'',search:(url.searchParams.get('q')||'').slice(0,120),offset:Number(url.searchParams.get('offset'))||0}));
   if(req.method==='GET'&&url.pathname.startsWith('/api/assets/')){const a=store.get(url.pathname.split('/').pop());return reply(res,a?200:404,a||{error:'Model not found.'})}

@@ -1,6 +1,6 @@
 {
   "name": "gfp-vox-atlas",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "description": "Neon Codex live asset library and Vox voxel studio for Wix and Railway",

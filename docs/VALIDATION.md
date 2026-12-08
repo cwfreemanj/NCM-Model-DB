@@ -2,7 +2,7 @@
 
 ## Automated checks
 
-`npm test` passed all 18 tests on Node 24.22.3. The tests execute the real recipe builder, native model loading, GLB exporter, Velo module/page bridge, OpenAI request adapter and HTTP/SQLite service. Network/provider boundaries use deliberate test substitutes; no live OpenAI billing call or live Wix write was made.
+`npm test` passed all 32 tests on Node 24.22.3. The tests execute the real recipe builder, native model loading, GLB exporter, Velo module/page bridge, OpenAI request adapter and HTTP/SQLite service. Network/provider boundaries use deliberate test substitutes; no live OpenAI billing call or live Wix write was made.
 
 Covered:
 
@@ -21,9 +21,18 @@ Covered:
 
 `node scripts/extract-assets.cjs --validate-only` passed for all **134** models, **449** clips and **6,952** mesh parts. All animation targets and sampled transform matrices are finite and resolvable. Every model passes the widget's import validator. Advanced procedural geometries are serialized as their exact baked BufferGeometry before distribution. All thumbnail paths and recorded file byte counts were checked.
 
+## 1.1.0 additions
+
+- All 134 native model variants pass the JSON validator and preserve original geometry, object hierarchy and animation tracks. Repeated palette changes restore exact source colors without accumulating tint.
+- Per-model palette overrides, explicit Source palette choices, gallery inheritance, persistence and unavailable-storage behavior are tested.
+- Temporary GPU input color conversion restores editable material values even if a draw fails.
+- Wix handshake tests simulate late iframe load, lost initial messages, delayed page readiness, exact sender/origin enforcement, bounded retries, single action delivery and correlated responses.
+
 ## Browser checks
 
 The hosted-format interface and the single-file HTML edition were opened in the cloud browser. Tested: category collection display, model detail windows, native kit text and motion choices, studio transform edits, Undo/Redo, add/delete, IndexedDB draft restoration, JSON export and GLB download (including the standalone Aequivar export), and the explicit unconnected-Vox error that leaves the existing model intact.
+
+For 1.1.0, verified global theme switching, the individual model selector, gallery expansion/collapse, saved preferences after reload, independent overrides across global changes, themed JSON and GLB downloads, and the themed model opening in Studio. The downloaded Prime Corinth JSON and GLB each retain 11 motion clips and 16 materials.
 
 The browser's **WebGL context is disabled**, so live GPU shading, orbit rendering and animated playback could not be visually verified there. Static previews are exact mesh projections and appeared correctly once loaded. Native animation transforms, frame bounds, import parsing and GLB output were checked numerically. Confirm interactive GPU rendering on the actual target device after installation.
 

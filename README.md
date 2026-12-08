@@ -1,4 +1,4 @@
-# Vox Atlas — Get First Page LLC
+# Vox Atlas 1.1.0 — Get First Page LLC
 
 A compact HTML model library and starter voxel studio styled around Get First Page, the Aurealium Order, and Neon Codex Massive. This is a separate widget/service; it does not modify the live game or its multiplayer server.
 
@@ -6,11 +6,19 @@ A compact HTML model library and starter voxel studio styled around Get First Pa
 
 - **134 actual models:** 26 characters (24 native champions plus Lexa and Ethon), 58 enemies/bosses, 24 buildings, 23 props, and 3 original-layout dungeon/hub arrival-court scene excerpts.
 - **449 motion clips**, sampled from native game poses or taken from the latest Book III workshop. Model windows include real kit descriptions and motion previews.
-- Category carousels, search, orbit/zoom controls, material wireframe view, individual JSON downloads and animated **GLB** exports.
+- Expandable category galleries with responsive grids, remembered open/closed sections, search, orbit/zoom controls, material wireframe view, individual JSON downloads and animated **GLB** exports.
+- **Eight philosophical themes plus Source palette**: coordinated interface colors, global gallery palettes and independent per-model palette choices in the preview window. Chosen colors travel into JSON/GLB downloads and editable Studio copies.
+- Load-aware Wix connection retries and stage diagnostics, plus an import-free round-trip test page. The live site still needs verification after installation.
 - A starter studio: primitive pieces, a rig/part outliner, position/rotation/dimension and material editing, Undo/Redo, motion scrubbing, custom pose keys and browser draft saving.
 - **Vox:** a secure OpenAI Responses API integration that produces validated shape recipes, rig nodes, colors/materials, and optional motion tracks. Railway jobs prevent the Wix request from waiting for the entire generation.
 - Community submissions, explicit sharing licenses, owner review/preview, publication, public model downloads and owner-scoped withdrawal. SQLite data stays on a Railway volume; Wix supplies verified member identity.
 - Local transparent PNG previews for fast placeholders and browsers without WebGL. Interactive 3D/motion viewing requires WebGL. JSON/GLB export and data editing remain available without it.
+
+## Upgrade from 1.0.0
+
+Read [UPGRADE-1.1.0.md](UPGRADE-1.1.0.md) before replacing files. Keep the existing Railway variables and persistent volume. Replace the repository files, let Railway redeploy, and update/publish the supplied Wix page relay. No new secrets or database migration are needed.
+
+Read [docs/THEMES-AND-GALLERIES.md](docs/THEMES-AND-GALLERIES.md) for theme meanings, individual palette choices and export behavior.
 
 ## Run locally
 
